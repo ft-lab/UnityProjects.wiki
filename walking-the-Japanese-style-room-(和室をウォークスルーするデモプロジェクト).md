@@ -1,4 +1,7 @@
 # JapaneseStyleRoomGI (in Unity 5)
+
+[[https://github.com/ft-lab/UnityProjects/tree/master/JapaneseStyleRoomGI]]にプロジェクトをアップロード。
+
 和室をウォークスルーするUnity5のGI機能(enlighten)を使ったデモプロジェクトです。
 Unity 5のlightmap実装が大きく変わったので、その検証をかねて作成しました。
 
