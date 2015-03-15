@@ -5,6 +5,10 @@
 和室をウォークスルーするUnity5のGI機能(enlighten)を使ったデモプロジェクトです。
 Unity 5のlightmap実装が大きく変わったので、その検証をかねて作成しました。
 
+![](https://github.com/ft-lab/UnityProjects/blob/master/wiki_images/unity5_jroom_01.jpg)
+![](https://github.com/ft-lab/UnityProjects/blob/master/wiki_images/unity5_jroom_02.jpg)
+![](https://github.com/ft-lab/UnityProjects/blob/master/wiki_images/unity5_jroom_03.jpg)
+
 ## ビルド前に
 
 Unity5の標準Assetを使用しています。メインメニューから
